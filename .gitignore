@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# SQLite databases (large tile cache and user track data)
+*.db
+*.db-shm
+*.db-wal
+
+# Saved routes (user-generated data)
+saved_routes/
+
+# OS
+.DS_Store
+Thumbs.db
